@@ -1,0 +1,24 @@
+# Private competition inputs and generated predictions
+data/*
+!data/.gitkeep
+run/
+*.csv
+*.tsv
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.bin
+*.ubj
+*.cbm
+*.zip
+ag_models/
+refit*/
+.venv*/
+__pycache__/
+*.pyc
+*.log
+catboost_info/
+.env
+*.pem
+*.key
