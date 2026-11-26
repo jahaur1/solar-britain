@@ -1,9 +1,13 @@
 {
   ".gitignore": "aa32a819dc27f096f5ccb86e61915250b7d5e1061362ee357ba7041ba53ed58d",
-  "README.md": "a41c46f8a5ece56ded38549395b3b353dab258802fe3e8d4e4716f6f5b660a92",
+  "README.md": "58c2120ea1b585eb03efae9a2c2a518710ee1b96cac01865c2861b9473961e0a",
   "code/benchmark_local.py": "860cfb7a30b9665899ac752a9a05cb216de2a36faa9964c3a04f0a9bce7e5545",
   "code/calibration.py": "8dfed7fbff369755c8fb8a9eecfd829ef2483228b86047795012c539cef06c37",
+  "code/environment.json": "1d5e0f41484e743504b8c4b8fc4e55e6a87cc4503875475c680c61cfbd3c2421",
+  "code/frozen_recipe.json": "0b7b10ce6659f3d1fefff766fa6ff61cc04552549ad841963e1512fb6c4dceb9",
+  "code/frozen_validation.json": "5444b6cb96acf13128e8659fca30904ff872cb66cc1c57d5280e8eec64859043",
   "code/reproduce_submission.py": "298191bcffdececdac6bc76c20e4ee2b9ceac6b903ce0da6f284acef098f0f6c",
+  "code/requirements.txt": "c19a26e1888d748cd632a72c8b2be3aa58ab5baa3d691d9a27b8bfecca468647",
   "code/solar_ag_kt_clock.py": "88d2b6705fda0af1c9a039462b95d3a084c8a206c5de666a80150c057cfa8785",
   "code/solar_ag_submit.py": "00a39d1eaeb031e05bce140e62f0cae38339c8a037f0e98b46e9b8b3d0ecae95",
   "code/solar_baseline.py": "86bac4443dd58c37764b470073cad4717be6330a3a59ed7434551f0cf494bec9",
@@ -12,9 +16,12 @@
   "code/solar_phys_try.py": "7f1f54b187c45e41be4735901c599680166666e691a4eb6bcf33fa4401fcde52",
   "code/solar_weather_dynamics.py": "8af202c8f32be11ab7a09aaa173bb7d9eaf77e0da9fcc3dc25992fe2a3a61ff2",
   "code/validate_frozen.py": "00498532a2ccbbfd10279292a72064f59f405e7312d5948ce7c8e730ad0be76e",
-  "code/environment.json": "1d5e0f41484e743504b8c4b8fc4e55e6a87cc4503875475c680c61cfbd3c2421",
-  "code/frozen_recipe.json": "0b7b10ce6659f3d1fefff766fa6ff61cc04552549ad841963e1512fb6c4dceb9",
-  "code/frozen_validation.json": "5444b6cb96acf13128e8659fca30904ff872cb66cc1c57d5280e8eec64859043",
-  "code/requirements.txt": "c19a26e1888d748cd632a72c8b2be3aa58ab5baa3d691d9a27b8bfecca468647",
-  "data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  "data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "v2/README.md": "6aff47487860539cf773f0bba4a7632171ce37e54258677b39c8160c64c10a79",
+  "v2/code/solar_geometry.py": "ae62717b40d1514954a7c32d1a975d63515e074f21f76adf56375e68e7dfe45a",
+  "v2/code/v2_ensemble.py": "24127338ae568f3b1175f71d905d3388c76e4ba87874355f66db70c8c06b26ac",
+  "v2/code/v2_features.py": "84e453d76fe4f4a1441c45aa45339bd1355afbf066fadb599891c9997187aa7b",
+  "v2/code/v2_gbdt.py": "0a5088c083c59097ae1f430aaf2c32163a072212fb365441e943e519302c605c",
+  "v2/code/v2_seq_nn.py": "1383f1896dfa80e4102f3fb9c0835ade729a925ec8a546e3b6edd1038745e5eb",
+  "v2/requirements.txt": "55bee1bba7446c34d54b6290f1f91356ab0787abd9c8cec5d04bf0ae69232b1f"
 }
